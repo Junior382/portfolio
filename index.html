@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kibirige Sudais | Full Stack Developer & DevOps Engineer</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <style>
+        /* Full screen starry night background */
+        .hero-bg {
+            background: linear-gradient(to bottom, rgba(5, 12, 24, 0.8), rgba(8, 15, 26, 0.9)),
+            url('https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?q=80&w=2000&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        /* Glass Card overlay matching inspiration design */
+        .glass-box {
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+</head>
+
+<body class="bg-[#050c18] text-white font-sans antialiased selection:bg-orange-500 selection:text-white">
+
+<!-- Top Navigation Header -->
+<nav class="fixed top-0 left-0 w-full z-50 py-5 px-6 backdrop-blur-md bg-[#050c18]/60 border-b border-white/5">
+    <div class="max-w-5xl mx-auto flex justify-center items-center space-x-6 sm:space-x-8 text-xs sm:text-sm font-medium text-gray-300">
+        <a href="#about" class="hover:text-white transition-colors">About</a>
+        <a href="#skills" class="hover:text-white transition-colors">Skills</a>
+        <a href="#projects" class="hover:text-white transition-colors">Projects</a>
+        <a href="#certifications" class="hover:text-white transition-colors">Certifications</a>
+        <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero-bg min-h-screen flex items-center justify-center px-4 sm:px-6 relative py-24">
+
+    <!-- Main Glass Card Container -->
+    <div class="glass-box max-w-3xl w-full rounded-2xl p-8 sm:p-14 text-center space-y-8 mt-12" data-aos="fade-up">
+
+        <!-- Main Title -->
+        <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white">
+            I'm Kibirige Sudais.
+        </h1>
+
+        <!-- Description Paragraphs -->
+        <div class="space-y-4 max-w-2xl mx-auto text-gray-300 text-sm sm:text-base font-normal leading-relaxed">
+            <p>
+                I'm a Kampala-based <strong class="text-white font-semibold">Computer Science Student at ISBAT University</strong> building specialized expertise in <strong class="text-white font-semibold">DevOps, Linux Administration, Containerization, and Full-Stack Engineering</strong>.
+            </p>
+            <p>
+                Passionate about bridging development and operations to build scalable systems, automate server metrics, and streamline multi-tier Docker and Kubernetes applications.
+            </p>
+        </div>
+
+        <!-- Social Media Icons Row -->
+        <div class="flex justify-center items-center space-x-6 text-xl text-gray-300 pt-2">
+            <a href="https://github.com/Junior382" target="_blank" title="GitHub" class="hover:text-white transition-transform hover:scale-110"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com/in/kibirige-sudais" target="_blank" title="LinkedIn" class="hover:text-white transition-transform hover:scale-110"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="mailto:kibirigesudais@gmail.com" title="Email" class="hover:text-white transition-transform hover:scale-110"><i class="fa-solid fa-envelope"></i></a>
+            <a href="tel:+256000000000" title="Phone" class="hover:text-white transition-transform hover:scale-110"><i class="fa-solid fa-phone"></i></a>
+        </div>
+
+        <!-- Action Buttons Row -->
+        <div class="flex flex-wrap justify-center items-center gap-4 pt-4">
+            <!-- Resume Download Button -->
+            <a href="resume/Kibirige-Sudais-CV.pdf" download class="inline-flex items-center px-6 py-2.5 rounded-full border border-orange-500/80 text-white font-medium text-sm hover:bg-orange-500/10 transition-all shadow-lg shadow-orange-500/10">
+                Resume <i class="fa-solid fa-download ml-2 text-xs"></i>
+            </a>
+
+            <!-- Contact Button -->
+            <a href="#contact" class="inline-flex items-center px-6 py-2.5 rounded-full border border-gray-500/60 text-white font-medium text-sm hover:border-gray-300 transition-all">
+                Contact
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- Technical Skills Section -->
+<section id="skills" class="py-20 px-6 max-w-4xl mx-auto">
+    <h2 class="text-2xl font-bold border-b border-gray-800 pb-4 mb-8">Technical Skills</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm">
+        <div class="p-6 bg-slate-900/40 rounded-xl border border-white/5 space-y-2">
+            <h3 class="font-semibold text-orange-400 text-base">Programming & Languages</h3>
+            <p class="text-gray-300">Java, Python, C, JavaScript, Node.js, Bash, SQL</p>
+        </div>
+
+        <div class="p-6 bg-slate-900/40 rounded-xl border border-white/5 space-y-2">
+            <h3 class="font-semibold text-orange-400 text-base">DevOps & Infrastructure</h3>
+            <p class="text-gray-300">Docker, Kubernetes (Minikube), GitHub Actions, CI/CD Pipelines, Linux (Ubuntu), IaC Concepts</p>
+        </div>
+
+        <div class="p-6 bg-slate-900/40 rounded-xl border border-white/5 space-y-2">
+            <h3 class="font-semibold text-orange-400 text-base">Databases</h3>
+            <p class="text-gray-300">PostgreSQL, MySQL, SQLite, SQL Server</p>
+        </div>
+
+        <div class="p-6 bg-slate-900/40 rounded-xl border border-white/5 space-y-2">
+            <h3 class="font-semibold text-orange-400 text-base">Web Development & Tools</h3>
+            <p class="text-gray-300">React, Node.js, HTML5, CSS3, Git, GitHub, VS Code, WebStorm, IntelliJ IDEA</p>
+        </div>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="py-20 px-6 max-w-4xl mx-auto">
+    <h2 class="text-2xl font-bold border-b border-gray-800 pb-4 mb-8">Projects</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- Project 1 -->
+        <div class="p-6 bg-slate-900/40 rounded-xl border border-white/5 space-y-3 flex flex-col justify-between">
+            <div>
+                <h3 class="font-bold text-lg text-white">Linux Server Performance Script</h3>
+                <p class="text-xs text-orange-400 font-mono mt-1">Bash • Linux (Ubuntu) • DevOps</p>
+                <p class="text-xs text-gray-300 leading-relaxed mt-3">
+                    Custom shell script (<code class="bg-black/40 px-1 py-0.5 rounded text-gray-200">server-stats.sh</code>) to monitor Linux server stats including CPU usage, memory/disk allocations, uptime, and top CPU/RAM consuming processes.
+                </p>
+            </div>
+            <div class="pt-4">
+                <a href="https://github.com" target="_blank" class="text-xs text-gray-300 hover:text-white flex items-center"><i class="fa-brands fa-github mr-2"></i> View Repository</a>
+            </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="p-6 bg-slate-900/40 rounded-xl border border-white/5 space-y-3 flex flex-col justify-between">
+            <div>
+                <h3 class="font-bold text-lg text-white">Full-Stack Dockerized Infrastructure</h3>
+                <p class="text-xs text-orange-400 font-mono mt-1">Docker • Kubernetes • React • Node.js • PostgreSQL</p>
+                <p class="text-xs text-gray-300 leading-relaxed mt-3">
+                    Containerized multi-tier web environment managed via Docker Compose and deployed locally on Minikube to simulate microservice scaling and pod orchestration.
+                </p>
+            </div>
+            <div class="pt-4">
+                <a href="https://github.com" target="_blank" class="text-xs text-gray-300 hover:text-white flex items-center"><i class="fa-brands fa-github mr-2"></i> View Repository</a>
+            </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="p-6 bg-slate-900/40 rounded-xl border border-white/5 space-y-3 flex flex-col justify-between">
+            <div>
+                <h3 class="font-bold text-lg text-white">SACCO Management System</h3>
+                <p class="text-xs text-orange-400 font-mono mt-1">Java • OOP • SQL Database</p>
+                <p class="text-xs text-gray-300 leading-relaxed mt-3">
+                    Java application for managing SACCO operations featuring member account creation, transaction logs, and automated financial reporting with structured database integration.
+                </p>
+            </div>
+            <div class="pt-4">
+                <a href="https://github.com" target="_blank" class="text-xs text-gray-300 hover:text-white flex items-center"><i class="fa-brands fa-github mr-2"></i> View Repository</a>
+            </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="p-6 bg-slate-900/40 rounded-xl border border-white/5 space-y-3 flex flex-col justify-between">
+            <div>
+                <h3 class="font-bold text-lg text-white">Sales Inventory System</h3>
+                <p class="text-xs text-orange-400 font-mono mt-1">Java • Database Connectivity</p>
+                <p class="text-xs text-gray-300 leading-relaxed mt-3">
+                    Inventory and sales tracking tool built to streamline stock workflows, provide real-time product availability updates, and issue automated low-stock notifications.
+                </p>
+            </div>
+            <div class="pt-4">
+                <a href="https://github.com" target="_blank" class="text-xs text-gray-300 hover:text-white flex items-center"><i class="fa-brands fa-github mr-2"></i> View Repository</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Education & Certifications Section -->
+<section id="certifications" class="py-20 px-6 max-w-4xl mx-auto">
+    <h2 class="text-2xl font-bold border-b border-gray-800 pb-4 mb-8">Education & Certifications</h2>
+
+    <div class="space-y-6 text-sm">
+        <!-- Degree -->
+        <div class="p-6 bg-slate-900/40 rounded-xl border border-white/5 flex justify-between items-start">
+            <div>
+                <h3 class="font-bold text-base text-white">BSc Computer Science</h3>
+                <p class="text-gray-400 text-xs">ISBAT University</p>
+                <p class="text-xs text-gray-300 mt-2">Coursework: Data Structures, Operating Systems, Database Systems, Computer Networks, Software Engineering.</p>
+            </div>
+            <span class="text-xs font-mono text-orange-400">In Progress</span>
+        </div>
+
+        <!-- Website Certificate -->
+        <div class="p-6 bg-slate-900/40 rounded-xl border border-white/5 flex justify-between items-start">
+            <div>
+                <h3 class="font-bold text-base text-white">Website Designing Certificate</h3>
+                <p class="text-gray-400 text-xs">ISBAT City Campus</p>
+                <p class="text-xs text-gray-300 mt-2">Hands-on certification covering web architecture, HTML/CSS layout design, and frontend user interfaces.</p>
+            </div>
+            <span class="text-xs font-mono text-green-400"><i class="fa-solid fa-certificate mr-1"></i> Certified</span>
+        </div>
+
+        <!-- Roadmap Certifications -->
+        <div class="p-6 bg-slate-900/40 rounded-xl border border-white/5 space-y-2">
+            <h3 class="font-bold text-base text-white">Ongoing Learning Roadmaps</h3>
+            <ul class="text-xs text-gray-300 space-y-1 list-disc list-inside">
+                <li><strong>DevOps Engineering Roadmap:</strong> Containerization, Orchestration, CI/CD</li>
+                <li><strong>Linux Administration & Server Management:</strong> Infrastructure Hands-on Practice</li>
+                <li><strong>Cloud Engineering:</strong> AWS Fundamentals</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-20 px-6 max-w-4xl mx-auto border-t border-gray-900">
+    <div class="text-center space-y-4">
+        <h2 class="text-2xl font-bold">Get In Touch</h2>
+        <p class="text-xs text-gray-400 max-w-md mx-auto">
+            Available for software engineering, web development, and DevOps roles or internship opportunities.
+        </p>
+        <div class="pt-4">
+            <a href="mailto:kibirigesudais@gmail.com" class="inline-flex items-center px-6 py-2.5 rounded-full border border-gray-500/60 text-white font-medium text-sm hover:border-orange-500 hover:text-orange-400 transition-all">
+                <i class="fa-solid fa-envelope mr-2"></i> kibirigesudais@gmail.com
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-8 text-center text-xs text-gray-600 border-t border-white/5">
+    <p>© 2026 Kibirige Sudais. All rights reserved.</p>
+</footer>
+
+<!-- AOS Script -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init({ duration: 800, once: true });
+</script>
+</body>
+</html>
